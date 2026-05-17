@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CodeBuddy</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: linear-gradient(to right, #667eea, #764ba2);
+            color: white;
+            text-align: center;
+            padding: 50px;
+        }
+
+        textarea {
+            width: 90%;
+            height: 300px;
+            border-radius: 10px;
+            padding: 10px;
+            font-size: 16px;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            border: none;
+            border-radius: 10px;
+            background-color: #00c6ff;
+            color: white;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #0072ff;
+        }
+
+        .box {
+            background: rgba(0,0,0,0.3);
+            padding: 20px;
+            border-radius: 15px;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="box">
+        <h1>🤖 CodeBuddy</h1>
+
+        <form method="POST">
+            <textarea name="code" placeholder="Enter your code here..."></textarea>
+            <button type="submit">Explain</button>
+        </form>
+
+        <h2>Explanation:</h2>
+        <p>{{ explanation }}</p>
+    </div>
+
+</body>
+</html>
